@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مؤسسة قمة الفرصة التجارية — بريدة</title>
+<meta name="description" content="مؤسسة قمة الفرصة التجارية — مؤسسة تجارية سعودية متخصصة في التقسيط والتمويل بمدينة بريدة، منطقة القصيم. خدمات تقسيط مرنة وموثوقة.">
+<meta name="keywords" content="مؤسسة قمة الفرصة التجارية, تقسيط, بريدة, القصيم, تمويل, أقساط">
+<meta name="author" content="مؤسسة قمة الفرصة التجارية">
+<meta property="og:title" content="مؤسسة قمة الفرصة التجارية">
+<meta property="og:description" content="مؤسسة تجارية سعودية متخصصة في التقسيط والتمويل — بريدة، القصيم">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qimatalforsa.com">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="مؤسسة قمة الفرصة التجارية">
+<meta name="twitter:description" content="مؤسسة تجارية سعودية متخصصة في التقسيط والتمويل — بريدة، القصيم">
+<link rel="canonical" href="https://qimatalforsa.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#1a1a2e;--ink2:#4a4a6a;--bg:#fafaf8;
+  --teal:#0d7a6f;--teal-d:#0a5f57;--gold:#c5952a;--gold-lt:#fdf6e3;
+}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0f1923 0%,#1a2a3a 40%,#0d7a6f 100%);
+  padding:60px 24px 50px;text-align:center;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:-50%;right:-30%;width:500px;height:500px;
+  background:radial-gradient(circle,rgba(197,149,42,0.12) 0%,transparent 70%);
+}
+.logo-circle{
+  width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,0.1);
+  border:2px solid rgba(255,255,255,0.2);display:inline-flex;align-items:center;
+  justify-content:center;margin-bottom:20px;backdrop-filter:blur(10px);
+}
+.logo-circle svg{width:44px;height:44px}
+.hero h1{font-size:28px;font-weight:700;color:#fff;margin-bottom:8px;line-height:1.4}
+.hero .sub{font-size:15px;color:rgba(255,255,255,0.7);margin-bottom:24px;font-weight:500}
+.hero .tagline{
+  display:inline-block;background:rgba(197,149,42,0.15);border:1px solid rgba(197,149,42,0.3);
+  border-radius:100px;padding:8px 24px;font-size:14px;color:#e8d5a0;font-weight:600;
+}
+
+/* Section */
+.section{max-width:600px;margin:0 auto;padding:40px 20px}
+.section-title{font-size:20px;font-weight:700;color:var(--ink);margin-bottom:20px;text-align:center}
+.section-title span{color:var(--teal)}
+
+/* Services */
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.svc{
+  background:#fff;border-radius:14px;padding:20px 16px;text-align:center;
+  border:1px solid #eee;transition:transform 0.2s;
+}
+.svc:hover{transform:translateY(-2px)}
+.svc .icon{font-size:32px;margin-bottom:10px}
+.svc h3{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.svc p{font-size:13px;color:var(--ink2);line-height:1.5}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  background:linear-gradient(135deg,#0f1923,#1a2a3a);border-radius:16px;padding:28px 16px;
+}
+.stat{text-align:center}
+.stat .num{font-size:26px;font-weight:700;color:var(--gold)}
+.stat .lbl{font-size:12px;color:rgba(255,255,255,0.7);margin-top:4px}
+
+/* Values */
+.values{display:flex;flex-direction:column;gap:12px}
+.val-item{
+  display:flex;align-items:flex-start;gap:12px;background:#fff;
+  border-radius:12px;padding:16px;border-right:4px solid var(--teal);
+}
+.val-item .icon{font-size:24px;flex-shrink:0}
+.val-item h4{font-size:15px;font-weight:700;margin-bottom:3px}
+.val-item p{font-size:13px;color:var(--ink2);line-height:1.5}
+
+/* Contact */
+.contact{
+  background:#fff;border-radius:16px;padding:28px 20px;
+  border:1px solid #eee;text-align:center;
+}
+.contact-row{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0;font-size:15px;color:var(--ink)}
+.contact-row .icon{font-size:20px}
+.contact-row a{color:var(--teal);text-decoration:none;font-weight:600}
+.map-link{
+  display:inline-block;margin-top:16px;background:var(--teal);color:#fff;
+  padding:12px 32px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;
+}
+
+/* Footer */
+.footer{
+  text-align:center;padding:24px 20px;font-size:12px;color:var(--ink2);
+  border-top:1px solid #eee;margin-top:20px;
+}
+
+/* Schema.org */
+</style>
+
+<!-- Structured Data for Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "مؤسسة قمة الفرصة التجارية",
+  "alternateName": "Qimat Al-Forsa Trading",
+  "description": "مؤسسة تجارية سعودية متخصصة في التقسيط والتمويل بمدينة بريدة",
+  "url": "https://qimatalforsa.com",
+  "telephone": "+966555171283",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "شارع الثلاثين",
+    "addressLocality": "بريدة",
+    "addressRegion": "القصيم",
+    "addressCountry": "SA",
+    "postalCode": "52391"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "26.3292",
+    "longitude": "43.9610"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday"],
+    "opens": "08:00",
+    "closes": "22:00"
+  },
+  "areaServed": "القصيم، المملكة العربية السعودية"
+}
+</script>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo-circle">
+    <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L6 14v20l18 10 18-10V14L24 4z" stroke="rgba(255,255,255,0.8)" stroke-width="2" fill="none"/><path d="M24 14l-10 6v12l10 6 10-6V20l-10-6z" fill="rgba(197,149,42,0.3)" stroke="rgba(197,149,42,0.8)" stroke-width="1.5"/><circle cx="24" cy="26" r="4" fill="rgba(255,255,255,0.9)"/></svg>
+  </div>
+  <h1>مؤسسة قمة الفرصة التجارية</h1>
+  <div class="sub">بريدة — منطقة القصيم</div>
+  <div class="tagline">✦ خدمات تقسيط مرنة وموثوقة</div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">خدماتنا <span>المتميزة</span></h2>
+  <div class="services">
+    <div class="svc"><div class="icon">📋</div><h3>تقسيط مرن</h3><p>خطط سداد مريحة تناسب ميزانيتك</p></div>
+    <div class="svc"><div class="icon">🤝</div><h3>شراكات استثمارية</h3><p>فرص استثمارية مبنية على الثقة</p></div>
+    <div class="svc"><div class="icon">⚡</div><h3>إجراءات سريعة</h3><p>موافقة سريعة وإجراءات مبسّطة</p></div>
+    <div class="svc"><div class="icon">🔒</div><h3>سرية تامة</h3><p>حماية كاملة لبياناتك الشخصية</p></div>
+  </div>
+</div>
+
+<div class="section" style="padding-top:10px">
+  <div class="stats">
+    <div class="stat"><div class="num">+٥</div><div class="lbl">سنوات خبرة</div></div>
+    <div class="stat"><div class="num">+٥٠٠</div><div class="lbl">عميل</div></div>
+    <div class="stat"><div class="num">القصيم</div><div class="lbl">المقر الرئيسي</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">لماذا <span>قمة الفرصة</span>؟</h2>
+  <div class="values">
+    <div class="val-item"><div class="icon">✅</div><div><h4>موثوقية عالية</h4><p>مؤسسة مرخّصة ومسجّلة رسمياً في المملكة العربية السعودية</p></div></div>
+    <div class="val-item"><div class="icon">📊</div><div><h4>شفافية كاملة</h4><p>عقود واضحة وجداول سداد مفصّلة بدون رسوم مخفية</p></div></div>
+    <div class="val-item"><div class="icon">🕐</div><div><h4>مرونة في السداد</h4><p>فترات سداد متعددة تتناسب مع إمكانياتك</p></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">تواصل <span>معنا</span></h2>
+  <div class="contact">
+    <div class="contact-row"><span class="icon">📞</span><a href="tel:+966555171283" dir="ltr">0555171283</a></div>
+    <div class="contact-row"><span class="icon">☎️</span><a href="tel:+966163839323" dir="ltr">016 383 9323</a></div>
+    <div class="contact-row"><span class="icon">📍</span><span>بريدة — شارع الثلاثين</span></div>
+    <div class="contact-row"><span class="icon">🕐</span><span>الأحد – الخميس: ٨ ص — ١٠ م</span></div>
+    <a class="map-link" href="https://maps.google.com/?q=26.3292,43.9610" target="_blank">📍 الموقع على الخريطة</a>
+  </div>
+</div>
+
+<div class="footer">
+  © 2026 مؤسسة قمة الفرصة التجارية — جميع الحقوق محفوظة
+</div>
+
+</body>
+</html>
