@@ -1,1036 +1,157 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta name="theme-color" content="#0A1628"/>
-<title>قمة الفرصة التجارية | تقسيط مريح بدون تعقيد</title>
-<meta name="description" content="مؤسسة قمة الفرصة التجارية - تقسيط الأجهزة والإلكترونيات والأثاث بأقساط مريحة في بريدة، القصيم"/>
-<meta name="robots" content="index, follow"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.rtl.min.css"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Readex+Pro:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061425">
+<title>مؤسسة قمة الفرصة التجارية</title>
+<meta name="description" content="مؤسسة قمة الفرصة التجارية في بريدة: جوالات وأجهزة وأثاث بأقساط مريحة، ونظام متكامل لإدارة العقود والتحصيل.">
+<meta property="og:title" content="مؤسسة قمة الفرصة التجارية">
+<meta property="og:description" content="مشترياتك بالتقسيط، بأقساط مريحة وبدون تعقيد.">
+<meta property="og:url" content="https://qimatalforsa.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-130 -160 260 260'%3E%3Crect x='-130' y='-160' width='260' height='260' rx='56' fill='%230b2138'/%3E%3Cpath fill='none' stroke='%23d9ab55' stroke-width='10' d='M-82 34A82 82 0 0 1 -15 -47M82 34A82 82 0 0 0 15 -47M-56 34A56 56 0 0 1 -15 -20M56 34A56 56 0 0 0 15 -20M-85 50H85'/%3E%3Cpath fill='%23fff6df' d='M0-128C6-86 9-74 36-64 9-54 6-48 0 36-6-48-9-54-36-64-9-74-6-86 0-128Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
 <style>
-:root {
-  --clr-primary: #0B6E4F;
-  --clr-primary-dark: #084A35;
-  --clr-gold: #D4A843;
-  --clr-gold-light: #F0D98D;
-  --clr-dark: #0A1628;
-  --clr-dark-soft: #152238;
-  --clr-light: #F8F6F0;
-  --clr-sand: #E8DCC8;
-  --clr-text: #1A1A2E;
-  --clr-muted: #6B7280;
-  --font-display: 'Readex Pro', sans-serif;
-  --font-body: 'Tajawal', sans-serif;
-}
+:root{--night:#061425;--navy:#0b2138;--navy2:#12355a;--gold:#d9ab55;--pale:#fbeec9;--deep:#a87424;--sand:#f7f0e2;--ink:#0b2138;--soft:#b9c6d6;
+--disp:'El Messiri','IBM Plex Sans Arabic',serif;--body:'IBM Plex Sans Arabic',Tahoma,sans-serif;--foil:linear-gradient(175deg,#fbeec9 8%,#d9ab55 52%,#a87424 96%)}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.8 var(--body);color:var(--ink);background:var(--sand);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--disp);line-height:1.35}
+h2{font-size:clamp(34px,4.6vw,60px);font-weight:700;text-wrap:balance}
+.w{width:min(1240px,100% - 48px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:6px 34px;border-radius:14px;font-weight:600;font-size:18px;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.gold{background:linear-gradient(160deg,#f6dfa4,#d9ab55 55%,#b98530);color:#0b2138;box-shadow:0 10px 34px rgba(217,171,85,.28),inset 0 1px 0 rgba(255,255,255,.6)}
+.line{border:1px solid rgba(217,171,85,.6);color:var(--pale)}
+.btn:hover{transform:translateY(-2px)}.line:hover{background:rgba(217,171,85,.12)}
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+header{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background .3s}
+header.on{background:rgba(6,20,37,.95);box-shadow:0 1px 0 rgba(217,171,85,.35)}
+header .w{display:flex;align-items:center;gap:36px;height:72px;width:min(1400px,100% - 48px)}
+.brand{display:flex;align-items:center;gap:12px;font:700 22px var(--disp);opacity:0;transition:opacity .3s}
+.on .brand{opacity:1}.brand svg{width:42px}
+nav{display:flex;gap:32px;margin-inline-start:auto;font-size:16px;color:#dbe4ee}nav a:hover{color:var(--gold)}
+header .btn{min-height:44px;font-size:16px;padding:4px 22px;border-radius:11px}
 
-html { scroll-behavior: smooth; overflow-x: hidden; }
-body {
-  font-family: var(--font-body);
-  color: var(--clr-text);
-  background: var(--clr-light);
-  overflow-x: hidden;
-  line-height: 1.8;
-}
+.hero{position:relative;min-height:100svh;color:#fff;overflow:hidden;text-align:center;background:radial-gradient(90% 62% at 50% 50%,#1d4a76 0,#0e2b49 38%,transparent 72%),linear-gradient(#04101e,#0a2039 48%,#061425);display:grid;grid-template-rows:46svh auto;}
+.sky{position:relative}
+.sky svg{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(35svh,400px);overflow:visible}
+.rings circle{fill:none;stroke:#d9ab55;stroke-width:.7;animation:ring 1.5s calc(.35s + var(--i)*.09s) both cubic-bezier(.2,.7,.2,1)}
+.sun{animation:rise 1.4s .1s both cubic-bezier(.2,.8,.2,1)}
+.star{transform-origin:0 34px;animation:star 1.3s .6s both cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 12px rgba(255,236,190,.65))}
+@keyframes ring{from{opacity:0;transform:scale(.8)}}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes star{from{opacity:0;transform:scaleY(0)}}
+.ground{position:relative;padding:0 24px 40px}
+.ground:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#d9ab55 22%,#fff3d2 50%,#d9ab55 78%,transparent)}
+.ref{display:grid;justify-items:center;gap:11px;padding-top:16px}
+.ref i{height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#d9ab55,transparent)}
+.ref i:nth-child(1){width:min(420px,70vw);opacity:.7}.ref i:nth-child(2){width:min(250px,44vw);opacity:.5}.ref i:nth-child(3){width:min(110px,20vw);opacity:.35}
+h1{font-size:clamp(62px,9.6vw,136px);font-weight:700;line-height:1.3;margin-top:4px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lat{font:400 clamp(13px,1.5vw,20px) Marcellus,serif;letter-spacing:.42em;margin-inline-end:-.42em;color:var(--gold);direction:ltr}
+.say{font-size:clamp(18px,1.7vw,23px);color:#dfe8f1;margin:16px 0 26px}
+.acts{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
 
-/* ─── HEADER ─── */
-.main-header {
-  position: fixed; top: 0; right: 0; left: 0; z-index: 1000;
-  background: rgba(10,22,40,0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(212,168,67,0.15);
-  transition: background 0.3s, box-shadow 0.3s;
-}
-.main-header.scrolled {
-  background: rgba(10,22,40,0.98);
-  box-shadow: 0 4px 30px rgba(0,0,0,0.3);
-}
-.header-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0.75rem 1.5rem;
-  max-width: 1200px; margin: 0 auto;
-}
-.brand-name {
-  font-family: var(--font-display);
-  font-weight: 700; font-size: 1.35rem;
-  color: #fff;
-  text-decoration: none;
-  display: flex; align-items: center; gap: 0.6rem;
-}
-.brand-icon {
-  width: 42px; height: 42px;
-  background: linear-gradient(135deg, var(--clr-primary), var(--clr-gold));
-  border-radius: 10px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.1rem; color: #fff;
-}
-.nav-links { display: flex; gap: 1.8rem; align-items: center; list-style: none; margin: 0; padding: 0; }
-.nav-links a {
-  color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.95rem;
-  font-weight: 500; transition: color 0.25s; position: relative;
-}
-.nav-links a::after {
-  content: ''; position: absolute; bottom: -4px; right: 0; width: 0; height: 2px;
-  background: var(--clr-gold); transition: width 0.3s;
-}
-.nav-links a:hover { color: var(--clr-gold); }
-.nav-links a:hover::after { width: 100%; }
-.nav-cta {
-  background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dark));
-  color: #fff !important; padding: 0.5rem 1.2rem; border-radius: 8px;
-  font-weight: 600; border: none; font-size: 0.9rem;
-}
-.nav-cta::after { display: none; }
-.nav-cta:hover { filter: brightness(1.15); }
+.prog{background:var(--night);color:#fff;padding:110px 0 130px}
+.prog h2{color:#fff;margin-bottom:44px}
+.shell{display:grid;grid-template-columns:270px 1fr;border:1px solid rgba(217,171,85,.38);border-radius:26px;overflow:hidden;background:linear-gradient(150deg,#12355a,#0b2138 45%,#081a2e);box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.tabs{padding:22px;display:grid;align-content:start;gap:10px;background:rgba(3,12,23,.5);border-inline-end:1px solid rgba(217,171,85,.22)}
+.tabs button{font:600 21px var(--disp);text-align:start;color:#e8eef5;background:none;border:1px solid transparent;border-radius:14px;padding:13px 22px;cursor:pointer;transition:background .2s}
+.tabs button:hover{background:rgba(255,255,255,.06)}
+.tabs button[aria-selected=true]{background:linear-gradient(160deg,#f6dfa4,#d9ab55 60%,#b98530);color:var(--navy)}
+.panes{display:grid;position:relative;overflow:hidden}
+.panes>svg{position:absolute;left:-150px;bottom:-60px;width:620px;opacity:.07;pointer-events:none}
+.js [role=tabpanel]{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .35s}
+.js [role=tabpanel].cur{visibility:visible;opacity:1}
+[role=tabpanel]{padding:44px 52px 50px;position:relative}
+[role=tabpanel] h3{font-size:clamp(34px,3.6vw,50px);background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content}
+.lead{font-size:20px;color:#dfe8f1;margin-bottom:24px}
+dl{display:grid;grid-template-columns:1fr 1fr;column-gap:52px}
+dl div{padding:18px 0;border-top:1px solid rgba(217,171,85,.24)}
+dt{font:600 22px var(--disp);color:#fff}dd{color:var(--soft);font-size:16.5px;line-height:1.7}
 
-.mobile-toggle {
-  display: none; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer;
-}
 
-/* ─── HERO ─── */
-.hero {
-  position: relative; min-height: 100vh;
-  display: flex; align-items: center;
-  background: linear-gradient(160deg, var(--clr-dark) 0%, var(--clr-dark-soft) 50%, var(--clr-primary-dark) 100%);
-  overflow: hidden;
-}
-.hero-bg-pattern {
-  position: absolute; inset: 0; opacity: 0.06;
-  background-image:
-    linear-gradient(60deg, transparent 40%, rgba(212,168,67,0.3) 40.5%, rgba(212,168,67,0.3) 41%, transparent 41.5%),
-    linear-gradient(-60deg, transparent 40%, rgba(11,110,79,0.3) 40.5%, rgba(11,110,79,0.3) 41%, transparent 41.5%);
-  background-size: 80px 140px;
-}
-/* Mountain peak SVG decoration */
-.hero-peak {
-  position: absolute; bottom: -2px; left: 0; right: 0; z-index: 2;
-}
-.hero-peak svg { display: block; width: 100%; height: auto; }
+.about{background:linear-gradient(120deg,#12355a,#0b2138 50%,#061425);color:#fff;position:relative;overflow:hidden;padding:120px 0}
+.about>svg{position:absolute;left:-90px;top:50%;transform:translateY(-50%);width:640px;opacity:.16}
+.about .w{position:relative}
+.about h2{max-width:17em;font-size:clamp(30px,3.7vw,50px);line-height:1.6;color:var(--pale)}
+.about p{max-width:38em;color:#dfe8f1;margin-top:24px;font-size:19px}
 
-.hero-content {
-  position: relative; z-index: 3;
-  max-width: 1200px; margin: 0 auto;
-  padding: 8rem 1.5rem 6rem;
-}
-.hero-badge {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  background: rgba(212,168,67,0.15);
-  border: 1px solid rgba(212,168,67,0.3);
-  color: var(--clr-gold-light);
-  padding: 0.4rem 1rem; border-radius: 50px;
-  font-size: 0.85rem; font-weight: 500;
-  margin-bottom: 1.5rem;
-  animation: fadeInDown 0.8s ease both;
-}
-.hero-badge i { font-size: 0.7rem; }
-.hero h1 {
-  font-family: var(--font-display);
-  font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.5rem);
-  color: #fff; line-height: 1.35;
-  margin-bottom: 1.2rem;
-  animation: fadeInDown 0.8s 0.15s ease both;
-}
-.hero h1 span { color: var(--clr-gold); }
-.hero-desc {
-  color: rgba(255,255,255,0.75);
-  font-size: 1.15rem; max-width: 560px;
-  margin-bottom: 2rem; line-height: 1.9;
-  animation: fadeInDown 0.8s 0.3s ease both;
-}
-.hero-actions {
-  display: flex; gap: 1rem; flex-wrap: wrap;
-  animation: fadeInDown 0.8s 0.45s ease both;
-}
-.btn-hero {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.85rem 2rem; border-radius: 10px; font-weight: 700;
-  font-size: 1.05rem; text-decoration: none; border: none; cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.btn-hero:hover { transform: translateY(-2px); }
-.btn-hero-primary {
-  background: linear-gradient(135deg, var(--clr-gold), #C49530);
-  color: var(--clr-dark); box-shadow: 0 8px 30px rgba(212,168,67,0.35);
-}
-.btn-hero-secondary {
-  background: rgba(255,255,255,0.08);
-  border: 1.5px solid rgba(255,255,255,0.2);
-  color: #fff;
-}
-.btn-hero-secondary:hover { background: rgba(255,255,255,0.14); color: #fff; }
+.faq{padding:120px 0}.faq .w{display:grid;grid-template-columns:1fr 1.7fr;gap:60px;align-items:start}
+details{border-bottom:1px solid #dcc897}details:first-child{border-top:1px solid #dcc897}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;font:600 23px/1.5 var(--disp);padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:11px;height:11px;border:solid #a87424;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .25s;margin-inline-end:6px}
+[open] summary:after{transform:rotate(225deg)}
+details p{padding:0 0 24px;max-width:36em;color:#3d4b5b}
 
-.hero-stats {
-  display: flex; gap: 3rem; margin-top: 3.5rem;
-  animation: fadeInDown 0.8s 0.6s ease both;
-}
-.hero-stat { text-align: center; }
-.hero-stat-num {
-  font-family: var(--font-display);
-  font-weight: 800; font-size: 2rem; color: var(--clr-gold);
-  line-height: 1.2;
-}
-.hero-stat-label { color: rgba(255,255,255,0.55); font-size: 0.85rem; }
+.end{background:var(--night);color:#fff;padding:110px 0 36px;text-align:center}
+.end .m{width:150px;margin-inline:auto;display:block}
+.tel b{font-weight:700;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tel{display:inline-flex;gap:.34em;font:600 clamp(42px,8vw,104px)/1.3 var(--body);direction:ltr;color:#fff;margin:10px 0 24px;font-variant-numeric:tabular-nums}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 56px;margin:52px 0;color:#dfe8f1;font-size:17px}
+.info a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:7px;text-wrap:balance}
+.cr{border-top:1px solid rgba(217,171,85,.25);padding-top:26px;color:var(--soft);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 30px}
 
-/* ─── SECTIONS ─── */
-section { padding: 5rem 0; }
-.section-title {
-  font-family: var(--font-display);
-  font-weight: 700; font-size: 1.8rem;
-  text-align: center; margin-bottom: 0.6rem;
-  color: var(--clr-dark);
-}
-.section-sub {
-  text-align: center; color: var(--clr-muted);
-  font-size: 1.05rem; margin-bottom: 3rem;
-}
-
-/* ─── SERVICES ─── */
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
-}
-.service-card {
-  background: #fff;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid rgba(0,0,0,0.06);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  opacity: 0; transform: translateY(30px);
-}
-.service-card.visible {
-  animation: fadeUp 0.7s ease forwards;
-}
-.service-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 50px rgba(11,110,79,0.12);
-}
-.service-card-img {
-  height: 200px;
-  background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dark));
-  display: flex; align-items: center; justify-content: center;
-  font-size: 3.5rem; color: rgba(255,255,255,0.95);
-  position: relative; overflow: hidden;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
-}
-.service-card-img::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,0.15), transparent);
-}
-.service-card-body { padding: 1.5rem; }
-.service-card-body h3 {
-  font-family: var(--font-display);
-  font-weight: 700; font-size: 1.15rem;
-  margin-bottom: 0.6rem;
-}
-.service-card-body p {
-  color: var(--clr-muted); font-size: 0.92rem;
-  line-height: 1.7; margin-bottom: 1rem;
-  display: -webkit-box; -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical; overflow: hidden;
-}
-.service-link {
-  color: var(--clr-primary); font-weight: 600; text-decoration: none;
-  font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.4rem;
-  transition: gap 0.25s;
-}
-.service-link:hover { gap: 0.7rem; color: var(--clr-primary-dark); }
-
-/* ─── WHY US ─── */
-.why-section {
-  background: linear-gradient(160deg, var(--clr-primary) 0%, var(--clr-primary-dark) 100%);
-  position: relative; overflow: hidden;
-}
-.why-section::before {
-  content: ''; position: absolute; inset: 0;
-  background-image: radial-gradient(circle at 20% 80%, rgba(212,168,67,0.1) 0%, transparent 50%),
-                     radial-gradient(circle at 80% 20%, rgba(255,255,255,0.05) 0%, transparent 50%);
-}
-.why-section .section-title { color: #fff; }
-.why-section .section-sub { color: rgba(255,255,255,0.65); }
-.why-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 2rem;
-  max-width: 900px; margin: 0 auto; padding: 0 1.5rem;
-  position: relative; z-index: 1;
-}
-.why-item {
-  text-align: center;
-  opacity: 0; transform: translateX(30px);
-}
-.why-item.visible { animation: fadeRight 0.6s ease forwards; }
-.why-icon {
-  width: 64px; height: 64px;
-  background: rgba(255,255,255,0.12);
-  border-radius: 14px; margin: 0 auto 1rem;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.6rem; color: var(--clr-gold-light);
-  border: 1px solid rgba(255,255,255,0.08);
-  transition: transform 0.3s, background 0.3s;
-}
-.why-item:hover .why-icon {
-  transform: scale(1.1);
-  background: rgba(212,168,67,0.2);
-}
-.why-label {
-  color: #fff; font-weight: 600; font-size: 0.95rem;
-}
-
-/* ─── ABOUT ─── */
-.about-section { background: #fff; }
-.about-inner {
-  max-width: 1000px; margin: 0 auto; padding: 0 1.5rem;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;
-}
-.about-visual {
-  position: relative;
-}
-.about-card {
-  background: linear-gradient(160deg, var(--clr-dark) 0%, var(--clr-dark-soft) 100%);
-  border-radius: 20px; padding: 2.5rem; text-align: center;
-  position: relative; overflow: hidden;
-}
-.about-card::before {
-  content: ''; position: absolute; top: -30px; left: -30px;
-  width: 100px; height: 100px;
-  background: radial-gradient(circle, rgba(212,168,67,0.3), transparent 70%);
-}
-.about-card-icon {
-  font-size: 4rem; margin-bottom: 1rem;
-  background: linear-gradient(135deg, var(--clr-gold), var(--clr-gold-light));
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-}
-.about-card h3 {
-  font-family: var(--font-display);
-  font-weight: 700; color: #fff; font-size: 1.3rem; margin-bottom: 0.5rem;
-}
-.about-card p { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
-
-.about-text h2 {
-  font-family: var(--font-display);
-  font-weight: 700; font-size: 1.6rem; margin-bottom: 1rem;
-  color: var(--clr-dark);
-}
-.about-text p {
-  color: var(--clr-muted); font-size: 1rem;
-  line-height: 1.9; margin-bottom: 1rem;
-}
-.about-features {
-  display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1.5rem;
-}
-.about-feat {
-  display: flex; align-items: center; gap: 0.7rem;
-  font-weight: 500; color: var(--clr-dark);
-}
-.about-feat i {
-  color: var(--clr-primary); font-size: 1rem;
-  width: 28px; height: 28px; display: flex; align-items: center; justify-content: center;
-  background: rgba(11,110,79,0.1); border-radius: 6px;
-}
-
-/* ─── FAQ ─── */
-.faq-section { background: var(--clr-light); }
-.faq-container { max-width: 700px; margin: 0 auto; padding: 0 1.5rem; }
-.faq-item {
-  background: #fff; border-radius: 12px;
-  margin-bottom: 0.8rem;
-  border: 1px solid rgba(0,0,0,0.06);
-  overflow: hidden;
-  transition: box-shadow 0.3s;
-}
-.faq-item:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
-.faq-q {
-  width: 100%; background: none; border: none;
-  padding: 1.2rem 1.5rem;
-  display: flex; justify-content: space-between; align-items: center;
-  cursor: pointer; font-family: var(--font-body);
-  font-size: 1rem; font-weight: 600; color: var(--clr-dark);
-  text-align: right;
-}
-.faq-q i {
-  color: var(--clr-primary);
-  transition: transform 0.3s;
-  flex-shrink: 0; margin-right: auto; margin-left: 0;
-}
-.faq-item.open .faq-q i { transform: rotate(180deg); }
-.faq-a {
-  max-height: 0; overflow: hidden;
-  transition: max-height 0.4s ease, padding 0.3s;
-}
-.faq-item.open .faq-a {
-  max-height: 300px;
-}
-.faq-a-inner {
-  padding: 0 1.5rem 1.2rem;
-  color: var(--clr-muted); font-size: 0.95rem; line-height: 1.8;
-}
-
-/* ─── TESTIMONIALS ─── */
-.testimonials-section { background: #fff; }
-.testimonials-track {
-  max-width: 900px; margin: 0 auto; padding: 0 1.5rem;
-  position: relative;
-}
-.testimonials-container {
-  position: relative; height: 260px;
-}
-.t-card {
-  position: absolute; top: 0; right: 0; width: 100%; max-width: 500px;
-  border-radius: 16px; padding: 2rem;
-  opacity: 0; pointer-events: none;
-  transform: translate(0, 0) scale(0.95);
-  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.t-card[data-active="true"] {
-  opacity: 1; pointer-events: auto; z-index: 50;
-  transform: translate(0, 0) scale(1);
-}
-.t-card[data-next="1"] {
-  opacity: 0.85; z-index: 40;
-  transform: translate(-18px, 18px) scale(0.97);
-}
-.t-card[data-next="2"] {
-  opacity: 0.6; z-index: 30;
-  transform: translate(-36px, 36px) scale(0.94);
-}
-.t-name {
-  font-family: var(--font-display);
-  font-weight: 700; color: #fff; font-size: 1.1rem; margin-bottom: 0.3rem;
-}
-.t-stars { display: flex; gap: 3px; margin-bottom: 0.8rem; }
-.t-stars i { color: var(--clr-gold-light); font-size: 0.85rem; }
-.t-text { color: rgba(255,255,255,0.9); font-size: 0.95rem; line-height: 1.8; }
-
-.t-nav {
-  display: flex; gap: 0.8rem; justify-content: center; margin-top: 1.5rem;
-}
-.t-nav button {
-  width: 44px; height: 44px; border-radius: 50%;
-  border: 1.5px solid rgba(0,0,0,0.15); background: #fff;
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; transition: all 0.25s;
-  color: var(--clr-dark);
-}
-.t-nav button:hover {
-  background: var(--clr-primary); color: #fff; border-color: var(--clr-primary);
-}
-
-/* ─── FOOTER ─── */
-.main-footer {
-  background: var(--clr-dark);
-  color: rgba(255,255,255,0.7);
-  padding: 4rem 0 0;
-}
-.footer-inner {
-  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
-  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem;
-}
-.footer-brand {
-  font-family: var(--font-display);
-  font-weight: 700; font-size: 1.3rem; color: #fff;
-  margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;
-}
-.footer-desc { font-size: 0.92rem; line-height: 1.8; margin-bottom: 1.5rem; }
-.footer-social { display: flex; gap: 0.7rem; }
-.footer-social a {
-  width: 40px; height: 40px; border-radius: 10px;
-  background: rgba(255,255,255,0.08);
-  display: flex; align-items: center; justify-content: center;
-  color: rgba(255,255,255,0.7); font-size: 1rem;
-  transition: background 0.25s, color 0.25s;
-  text-decoration: none;
-}
-.footer-social a:hover {
-  background: var(--clr-gold); color: var(--clr-dark);
-}
-.footer-col h4 {
-  font-family: var(--font-display);
-  font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 1.2rem;
-}
-.footer-col ul { list-style: none; padding: 0; }
-.footer-col li { margin-bottom: 0.7rem; }
-.footer-col a {
-  color: rgba(255,255,255,0.6); text-decoration: none;
-  font-size: 0.92rem; transition: color 0.2s;
-}
-.footer-col a:hover { color: var(--clr-gold); }
-.footer-contact-item {
-  display: flex; align-items: flex-start; gap: 0.7rem;
-  margin-bottom: 1rem; font-size: 0.92rem;
-}
-.footer-contact-item i {
-  color: var(--clr-gold); margin-top: 0.2rem; width: 18px; text-align: center;
-}
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.08);
-  padding: 1.5rem 0; margin-top: 3rem;
-  text-align: center; font-size: 0.85rem;
-  color: rgba(255,255,255,0.4);
-}
-.footer-bottom a { color: var(--clr-gold); text-decoration: none; }
-
-/* ─── FLOATING CTA ─── */
-.floating-wa {
-  position: fixed; bottom: 24px; left: 24px; z-index: 9999;
-  display: flex; align-items: center; gap: 0.5rem;
-  background: #25D366; color: #fff;
-  padding: 0.7rem 1.3rem; border-radius: 50px;
-  text-decoration: none; font-weight: 600; font-size: 0.95rem;
-  box-shadow: 0 6px 24px rgba(37,211,102,0.4);
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.floating-wa:hover {
-  transform: scale(1.05); color: #fff;
-  box-shadow: 0 8px 30px rgba(37,211,102,0.5);
-}
-.floating-wa i { font-size: 1.3rem; }
-
-/* ─── MAP SECTION ─── */
-.map-section { padding: 0; }
-.map-section iframe {
-  width: 100%; height: 300px; border: 0;
-  filter: grayscale(0.3);
-}
-
-/* ─── ANIMATIONS ─── */
-@keyframes fadeInDown {
-  from { opacity: 0; transform: translateY(-20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeUp {
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeRight {
-  to { opacity: 1; transform: translateX(0); }
-}
-
-/* ─── MOBILE NAV ─── */
-.mobile-menu {
-  position: fixed; top: 0; right: -100%; width: 280px; height: 100vh;
-  background: var(--clr-dark); z-index: 10001;
-  padding: 5rem 2rem 2rem;
-  transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.mobile-menu.open { right: 0; }
-.mobile-overlay {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.5);
-  z-index: 10000; opacity: 0; pointer-events: none;
-  transition: opacity 0.3s;
-}
-.mobile-overlay.open { opacity: 1; pointer-events: auto; }
-.mobile-menu-close {
-  position: absolute; top: 1.2rem; left: 1.2rem;
-  background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer;
-}
-.mobile-menu ul { list-style: none; padding: 0; }
-.mobile-menu li { margin-bottom: 1.2rem; }
-.mobile-menu a {
-  color: rgba(255,255,255,0.85); font-size: 1.1rem; font-weight: 500;
-  text-decoration: none; transition: color 0.2s;
-}
-.mobile-menu a:hover { color: var(--clr-gold); }
-
-/* ─── RESPONSIVE ─── */
-@media (max-width: 991px) {
-  .nav-links { display: none; }
-  .mobile-toggle { display: block; }
-  .hero-stats { gap: 1.5rem; }
-  .about-inner { grid-template-columns: 1fr; }
-  .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
-}
-@media (max-width: 767px) {
-  .hero-content { padding: 7rem 1.2rem 5rem; }
-  .hero h1 { font-size: 1.8rem; }
-  .hero-desc { font-size: 1rem; }
-  .hero-stats { flex-direction: column; gap: 1rem; align-items: flex-start; }
-  .hero-stat { text-align: right; display: flex; align-items: center; gap: 0.6rem; }
-  .hero-stat-num { font-size: 1.5rem; }
-  .services-grid { grid-template-columns: 1fr; }
-  .why-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-  .testimonials-container { height: 280px; }
-  .t-card { max-width: 100%; }
-  section { padding: 3.5rem 0; }
-}
-
-/* ─── SCHEMA.ORG ─── */
+@media(max-width:1000px){nav{display:none}header .btn{margin-inline-start:auto}
+.shell{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(5,1fr);gap:4px;padding:10px;border:0;border-bottom:1px solid rgba(217,171,85,.22)}
+.tabs button{padding:12px 2px;text-align:center;font-size:18px}.faq .w{grid-template-columns:1fr;gap:28px}}
+@media(max-width:640px){.w,header .w{width:calc(100% - 36px)}
+.hero{grid-template-rows:44svh auto;background:radial-gradient(130% 46% at 50% 44%,#1d4a76 0,#0e2b49 40%,transparent 74%),linear-gradient(#04101e,#0a2039 44%,#061425)}
+.sky svg{height:min(29svh,56vw)}.acts .btn{width:100%;max-width:340px}
+.prog,.about,.faq{padding:76px 0}.end{padding-top:76px}
+.prog h2{margin-bottom:28px}
+.shell{border-radius:20px}.tabs button{font-size:15.5px;border-radius:10px}
+[role=tabpanel]{padding:26px 22px 30px}dl{grid-template-columns:1fr}dl div{padding:14px 0}
+summary{font-size:20px}.info{flex-direction:column;align-items:center;gap:14px}.cr{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="v" gradientUnits="userSpaceOnUse" x1="0" y1="-70" x2="0" y2="60"><stop offset="0" stop-color="#fbeec9"/><stop offset=".5" stop-color="#d9ab55"/><stop offset="1" stop-color="#a87424"/></linearGradient>
+<g id="mk"><path fill="url(#v)" d="M-38.0 34A38.0 38.0 0 0 1 -15 -0.914V10.357A28.0 28.0 0 0 0 -28.0 34ZM38.0 34A38.0 38.0 0 0 0 15 -0.914V10.357A28.0 28.0 0 0 1 28.0 34ZM-62.0 34A62.0 62.0 0 0 1 -15 -26.158V-17.875A54.0 54.0 0 0 0 -54.0 34ZM62.0 34A62.0 62.0 0 0 0 15 -26.158V-17.875A54.0 54.0 0 0 1 54.0 34ZM-85.25 34A85.25 85.25 0 0 1 -15 -49.920V-43.308A78.75 78.75 0 0 0 -78.75 34ZM85.25 34A85.25 85.25 0 0 0 15 -49.920V-43.308A78.75 78.75 0 0 1 78.75 34Z"/><rect fill="url(#v)" x="-85" y="44" width="170" height="6" rx="3"/><rect fill="url(#v)" x="-46" y="58" width="92" height="5" rx="2.5"/><path fill="#fff6df" d="M0 -128C5.76 -86 9.216 -74.368 36 -64C9.216 -53.632 5.76 -48 0 36C-5.76 -48 -9.216 -53.632 -36 -64C-9.216 -74.368 -5.76 -86 0 -128Z"/></g>
+<clipPath id="up"><rect x="-900" y="-900" width="1800" height="934"/></clipPath>
+</defs></svg>
 
-<!-- HEADER -->
-<header class="main-header" id="header">
-  <div class="header-inner">
-    <a class="brand-name" href="#">
-      <div class="brand-icon"><i class="fas fa-mountain"></i></div>
-      قمة الفرصة
-    </a>
-    <ul class="nav-links">
-      <li><a href="#services">خدماتنا</a></li>
-      <li><a href="#why">لماذا نحن</a></li>
-      <li><a href="#about">من نحن</a></li>
-      <li><a href="#faq">الأسئلة الشائعة</a></li>
-      <li><a href="https://wa.me/+966555171283" class="nav-cta"><i class="fab fa-whatsapp"></i> تواصل معنا</a></li>
-      <li><a href="https://app.qimatalforsa.com" class="nav-cta" style="background:linear-gradient(135deg,var(--clr-gold),#C49530);color:var(--clr-dark);"><i class="fas fa-sign-in-alt"></i> دخول النظام</a></li>
-    </ul>
-    <button class="mobile-toggle" onclick="toggleMobile()"><i class="fas fa-bars"></i></button>
-  </div>
-</header>
+<header id="hd"><div class="w"><a class="brand" href="#top"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg>قمة الفرصة</a>
+<nav aria-label="أقسام الصفحة"><a href="#program">البرنامج</a><a class="lk" href="contract.html" hidden>استعلم عن عقدك</a><a href="#about">من نحن</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn line" href="https://app.qimatalforsa.com">دخول البرنامج</a></div></header>
 
-<!-- MOBILE MENU -->
-<div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
-<nav class="mobile-menu" id="mobileMenu">
-  <button class="mobile-menu-close" onclick="toggleMobile()"><i class="fas fa-times"></i></button>
-  <ul>
-    <li><a href="#services" onclick="toggleMobile()">خدماتنا</a></li>
-    <li><a href="#why" onclick="toggleMobile()">لماذا نحن</a></li>
-    <li><a href="#about" onclick="toggleMobile()">من نحن</a></li>
-    <li><a href="#faq" onclick="toggleMobile()">الأسئلة الشائعة</a></li>
-    <li><a href="#testimonials" onclick="toggleMobile()">آراء العملاء</a></li>
-    <li><a href="https://wa.me/+966555171283" style="color:var(--clr-gold)"><i class="fab fa-whatsapp"></i> تواصل معنا</a></li>
-    <li><a href="https://app.qimatalforsa.com" style="color:var(--clr-gold)"><i class="fas fa-sign-in-alt"></i> دخول النظام</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
+<main id="top">
 <section class="hero">
-  <div class="hero-bg-pattern"></div>
-  <div class="hero-content">
-    <div class="hero-badge"><i class="fas fa-circle"></i> مؤسسة قمة الفرصة التجارية — بريدة، القصيم</div>
-    <h1>مشترياتك بالتقسيط<br/>بأقساط <span>مريحة وبدون تعقيد</span></h1>
-    <p class="hero-desc">نوفّر لك أجهزة إلكترونية، جوالات، أثاث، وأكثر — بتقسيط ميسّر وإجراءات سريعة. اختر اللي يناسبك وادفع براحتك.</p>
-    <div class="hero-actions">
-      <a href="https://wa.me/+966555171283" class="btn-hero btn-hero-primary">
-        <i class="fab fa-whatsapp"></i> تواصل الحين
-      </a>
-      <a href="#services" class="btn-hero btn-hero-secondary">
-        <i class="fas fa-arrow-down"></i> تعرّف على خدماتنا
-      </a>
-    </div>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="hero-stat-num">+500</div>
-        <div class="hero-stat-label">عميل سعيد</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">+5</div>
-        <div class="hero-stat-label">سنوات خبرة</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-num">100%</div>
-        <div class="hero-stat-label">متوافق مع الشريعة</div>
-      </div>
-    </div>
-  </div>
-  <div class="hero-peak">
-    <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,120 L0,80 Q360,0 720,60 Q1080,120 1440,40 L1440,120 Z" fill="var(--clr-light)"/>
-    </svg>
-  </div>
+<div class="sky"><svg viewBox="-102 -134 204 168" aria-hidden="true"><g clip-path="url(#up)"><g class="rings" transform="translate(0 34)"><circle r="112" style="--i:0" stroke-opacity="0.42"/><circle r="146" style="--i:1" stroke-opacity="0.39"/><circle r="180" style="--i:2" stroke-opacity="0.35"/><circle r="214" style="--i:3" stroke-opacity="0.32"/><circle r="248" style="--i:4" stroke-opacity="0.28"/><circle r="282" style="--i:5" stroke-opacity="0.25"/><circle r="316" style="--i:6" stroke-opacity="0.22"/><circle r="350" style="--i:7" stroke-opacity="0.18"/><circle r="384" style="--i:8" stroke-opacity="0.15"/><circle r="418" style="--i:9" stroke-opacity="0.11"/><circle r="452" style="--i:10" stroke-opacity="0.08"/><circle r="486" style="--i:11" stroke-opacity="0.05"/></g><path class="sun" fill="url(#v)" d="M-38.0 34A38.0 38.0 0 0 1 -15 -0.914V10.357A28.0 28.0 0 0 0 -28.0 34ZM38.0 34A38.0 38.0 0 0 0 15 -0.914V10.357A28.0 28.0 0 0 1 28.0 34ZM-62.0 34A62.0 62.0 0 0 1 -15 -26.158V-17.875A54.0 54.0 0 0 0 -54.0 34ZM62.0 34A62.0 62.0 0 0 0 15 -26.158V-17.875A54.0 54.0 0 0 1 54.0 34ZM-85.25 34A85.25 85.25 0 0 1 -15 -49.920V-43.308A78.75 78.75 0 0 0 -78.75 34ZM85.25 34A85.25 85.25 0 0 0 15 -49.920V-43.308A78.75 78.75 0 0 1 78.75 34Z"/><path class="star" fill="#fff6df" d="M0 -128C5.76 -86 9.216 -74.368 36 -64C9.216 -53.632 5.76 -48 0 36C-5.76 -48 -9.216 -53.632 -36 -64C-9.216 -74.368 -5.76 -86 0 -128Z"/></g></svg></div>
+<div class="ground"><div class="ref"><i></i><i></i><i></i></div>
+<h1>قمة الفرصة</h1><p class="lat">QIMAT ALFORSA</p>
+<p class="say">مشترياتك بالتقسيط، بأقساط مريحة وبدون تعقيد</p>
+<div class="acts"><a class="btn gold" href="https://app.qimatalforsa.com">دخول البرنامج</a><a class="btn line lk" href="contract.html" hidden>استعلم عن عقدك</a><a class="btn line nolk" href="#program">تعرّف على البرنامج</a></div></div>
 </section>
 
-<!-- SERVICES -->
-<section id="services">
-  <h2 class="section-title">خدماتنا</h2>
-  <p class="section-sub">كل اللي تحتاجه بتقسيط مريح — اختر وتواصل معنا</p>
-  <div class="services-grid">
+<section class="prog" id="program"><div class="w"><h2>وش داخل البرنامج</h2>
+<div class="shell"><div class="tabs" role="tablist" aria-label="أقسام البرنامج"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">الرئيسية</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex=-1>العقود</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex=-1>المالية</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex=-1>التقارير</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex=-1>الإعدادات</button></div><div class="panes"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg><div role="tabpanel" id="p0" aria-labelledby="t0"><h3>الرئيسية</h3><p class="lead">كل اللي صار اليوم قدامك أول ما تفتح.</p><dl><div><dt>اليوم</dt><dd>العقود الجديدة والسدادات والتعديلات، ومتى صارت ومن سواها.</dd></div><div><dt>دفتر اليومية</dt><dd>كل مبلغ دخل أو طلع، مرتب باليوم.</dd></div><div><dt>كشف الحساب</dt><dd>حركة أي فترة تختارها من تاريخ إلى تاريخ.</dd></div><div><dt>الدورة</dt><dd>أقساط الدورة ووعود السداد والمستحقات بصفحة وحدة.</dd></div></dl></div><div role="tabpanel" id="p1" aria-labelledby="t1"><h3>العقود</h3><p class="lead">من كتابة العقد إلى آخر قسط.</p><dl><div><dt>عقد جديد</dt><dd>تفحص العميل برقم الهوية أو الجوال قبل ما تكتب العقد.</dd></div><div><dt>التحصيل</dt><dd>تسجيل القسط، أو السداد المبكر وإنهاء العقد.</dd></div><div><dt>ملف العميل</dt><dd>عقود العميل وسداداته وكفيله بمكان واحد.</dd></div><div><dt>تذكير المتأخرين</dt><dd>رسائل واتساب جاهزة حسب مدة التأخير.</dd></div><div><dt>كشوف العقود</dt><dd>كشف حساب رسمي بالشعار، جاهز للطباعة والإرسال.</dd></div></dl></div><div role="tabpanel" id="p2" aria-labelledby="t2"><h3>المالية</h3><p class="lead">وين الفلوس، ولمن.</p><dl><div><dt>الحسابات</dt><dd>رصيد كل فرصة وحركتها وكشفها.</dd></div><div><dt>السلف</dt><dd>من أخذ، وكم سدد، وكم باقي.</dd></div><div><dt>الزكاة</dt><dd>صندوق مستقل للجمع والصرف.</dd></div><div><dt>المبالغ المعلّقة</dt><dd>اللي لك واللي عليك إلى أن يتسدد.</dd></div><div><dt>الجرد</dt><dd>مطابقة الموجود مع المسجل.</dd></div><div><dt>البنوك</dt><dd>أرصدة الحسابات البنكية.</dd></div></dl></div><div role="tabpanel" id="p3" aria-labelledby="t3"><h3>التقارير</h3><p class="lead">الصورة الكاملة لكل دورة.</p><dl><div><dt>الدورة الحالية</dt><dd>المستحق والمحصّل ونسبة التحصيل.</dd></div><div><dt>الأقساط الجاية</dt><dd>المتوقع دخوله في الدورات القادمة.</dd></div><div><dt>المراكز المالية</dt><dd>صافي مركز كل فرصة.</dd></div><div><dt>تقرير السدادات</dt><dd>كل السدادات للفترة اللي تختارها.</dd></div><div><dt>السداد المبكر</dt><dd>العقود اللي انتهت قبل وقتها ونسبة خصمها.</dd></div></dl></div><div role="tabpanel" id="p4" aria-labelledby="t4"><h3>الإعدادات</h3><p class="lead">بياناتك محفوظة وتحت يدك.</p><dl><div><dt>المؤسسة</dt><dd>بيانات المؤسسة والنسب ورقم الدخول السري.</dd></div><div><dt>النسخ الاحتياطي</dt><dd>نسخة من بياناتك ترجع لها وقت ما تحتاج.</dd></div><div><dt>سجل النشاط</dt><dd>كل تعديل مسجل بوقته.</dd></div></dl></div></div></div></div></section>
 
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #1A7F5A, #0B6E4F);">
-        <img src="https://cdn.pixabay.com/photo/2019/11/18/00/38/phone-4633406_640.jpg" alt="تقسيط جوالات" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-mobile-alt" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>تقسيط الجوالات</h3>
-        <p>أحدث الجوالات من آيفون وسامسونج وغيرها متوفرة بأقساط شهرية مريحة. اختر جهازك واستلمه فوراً.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
+<section class="about" id="about"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg><div class="w"><h2>مؤسسة سعودية من بريدة، نبيع الأجهزة والأثاث والجوالات بالتقسيط المريح.</h2>
+<p>نخدم عملاءنا في بريدة ومنطقة القصيم بإجراءات سهلة وتعامل واضح، مبني على الثقة والالتزام بأحكام الشريعة الإسلامية.</p></div></section>
 
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #2E86AB, #1B5E7D);">
-        <img src="https://cdn.pixabay.com/photo/2019/02/21/19/52/television-4012638_640.jpg" alt="أجهزة إلكترونية" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-tv" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>تقسيط الأجهزة الإلكترونية</h3>
-        <p>شاشات، لابتوبات، أجهزة منزلية وكل ما تحتاجه من إلكترونيات — بتقسيط ميسّر وأسعار منافسة.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
+<section class="faq" id="faq"><div class="w"><h2>الأسئلة الشائعة</h2><div><details name="faq"><summary>وش المنتجات المتاحة بالتقسيط؟</summary><p>الجوالات والأجهزة الإلكترونية واللابتوبات والأثاث والأجهزة المنزلية وبضائع متنوعة. تواصل معنا واسأل عن أي منتج تبيه.</p></details><details name="faq"><summary>هل أحتاج كفيل؟</summary><p>حسب نوع المنتج وقيمة التقسيط. في كثير من الحالات ما تحتاج كفيل، ونوضح لك حسب حالتك.</p></details><details name="faq"><summary>كم مدة الأقساط؟</summary><p>تختلف حسب المنتج وقيمته، وتتحدد بالاتفاق بما يناسب ميزانيتك.</p></details><details name="faq"><summary>هل التقسيط متوافق مع الشريعة؟</summary><p>نعم، معاملاتنا مبنية على عقود بيع حقيقية متوافقة مع أحكام الشريعة الإسلامية.</p></details><details name="faq"><summary>وش الأوراق المطلوبة؟</summary><p>بشكل عام الهوية الوطنية وتعريف بالراتب، وتختلف حسب نوع المنتج.</p></details><details name="faq"><summary>هل تخدمون خارج بريدة؟</summary><p>مقرنا في بريدة ونخدم عملاءنا في منطقة القصيم. تواصل معنا ونوضح لك إمكانية الخدمة في منطقتك.</p></details></div></div></section>
+</main>
 
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #C49530, #9A7420);">
-        <img src="https://cdn.pixabay.com/photo/2017/03/28/12/11/chairs-2181960_640.jpg" alt="تقسيط أثاث" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-couch" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>تقسيط الأثاث</h3>
-        <p>جهّز بيتك بأحدث الأثاث والمفروشات بدون ما تحمل هم الدفعة الكاملة. أقساط مريحة تناسب ميزانيتك.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
-
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #7B2D8E, #5A1D6A);">
-        <img src="https://cdn.pixabay.com/photo/2016/10/22/15/32/washing-machine-1761024_640.jpg" alt="أجهزة منزلية" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-blender" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>تقسيط الأجهزة المنزلية</h3>
-        <p>ثلاجات، غسالات، مكيفات وأكثر — كل الأجهزة المنزلية اللي تحتاجها بأقساط شهرية ميسّرة.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
-
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #D4553A, #A8412C);">
-        <img src="https://cdn.pixabay.com/photo/2014/05/02/21/49/laptop-336373_640.jpg" alt="لابتوبات" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-laptop" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>تقسيط اللابتوبات</h3>
-        <p>للدراسة أو العمل — وفّر لابتوبك المناسب بتقسيط مريح وبدون تعقيدات أو رسوم خفية.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
-
-    <div class="service-card">
-      <div class="service-card-img" style="background: linear-gradient(135deg, #2C6E49, #1B4332);">
-        <img src="https://cdn.pixabay.com/photo/2017/03/13/17/26/ecommerce-2140603_640.jpg" alt="بضاعة متنوعة" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0.85;"/>
-        <i class="fas fa-boxes-stacked" style="position:relative;z-index:1;"></i>
-      </div>
-      <div class="service-card-body">
-        <h3>بضاعة متنوعة</h3>
-        <p>مجموعة واسعة من البضائع والمنتجات المتنوعة متوفرة بالتقسيط. تواصل معنا واسأل عن اللي تبيه.</p>
-        <a href="https://wa.me/+966555171283" class="service-link">اطلب الحين <i class="fas fa-chevron-left"></i></a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- WHY US -->
-<section class="why-section" id="why">
-  <h2 class="section-title">ليش قمة الفرصة؟</h2>
-  <p class="section-sub">نسهّل عليك التقسيط ونريحك من التعقيدات</p>
-  <div class="why-grid">
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-bolt"></i></div>
-      <div class="why-label">موافقة سريعة</div>
-    </div>
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-hand-holding-dollar"></i></div>
-      <div class="why-label">أقساط مريحة</div>
-    </div>
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
-      <div class="why-label">متوافق مع الشريعة</div>
-    </div>
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-file-contract"></i></div>
-      <div class="why-label">إجراءات بسيطة</div>
-    </div>
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-eye-slash"></i></div>
-      <div class="why-label">بدون رسوم خفية</div>
-    </div>
-    <div class="why-item">
-      <div class="why-icon"><i class="fas fa-headset"></i></div>
-      <div class="why-label">دعم مستمر</div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="about-section" id="about">
-  <div class="about-inner">
-    <div class="about-visual">
-      <div class="about-card">
-        <div class="about-card-icon"><i class="fas fa-mountain-sun"></i></div>
-        <h3>قمة الفرصة التجارية</h3>
-        <p>بريدة — منطقة القصيم</p>
-      </div>
-    </div>
-    <div class="about-text">
-      <h2>نبذة عن المؤسسة</h2>
-      <p>مؤسسة قمة الفرصة التجارية — مؤسسة سعودية متخصصة في بيع الأجهزة الإلكترونية والأثاث والجوالات بنظام التقسيط المريح. نخدم عملاءنا في بريدة ومنطقة القصيم بإجراءات سهلة وشفافية كاملة.</p>
-      <p>نحرص على تقديم تجربة تقسيط مريحة وعادلة، مبنية على الثقة والالتزام بأحكام الشريعة الإسلامية.</p>
-      <div class="about-features">
-        <div class="about-feat"><i class="fas fa-check"></i> خبرة سنوات في سوق التقسيط</div>
-        <div class="about-feat"><i class="fas fa-check"></i> تعامل شفاف وواضح</div>
-        <div class="about-feat"><i class="fas fa-check"></i> خدمة عملاء متميزة</div>
-        <div class="about-feat"><i class="fas fa-check"></i> أسعار تنافسية</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq-section" id="faq">
-  <h2 class="section-title">الأسئلة الشائعة</h2>
-  <p class="section-sub">أجوبة على أكثر الأسئلة اللي يسألها عملاؤنا</p>
-  <div class="faq-container">
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        ما هي المنتجات المتاحة بالتقسيط؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        نوفّر تقسيط على الجوالات، الأجهزة الإلكترونية، اللابتوبات، الأثاث، الأجهزة المنزلية، وبضائع متنوعة أخرى. تواصل معنا واسأل عن أي منتج تبيه.
-      </div></div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        هل أحتاج كفيل؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        حسب نوع المنتج وقيمة التقسيط. في كثير من الحالات ما تحتاج كفيل. تواصل معنا ونوضح لك كل التفاصيل حسب حالتك.
-      </div></div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        كم مدة الأقساط؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        تختلف مدة الأقساط حسب المنتج وقيمته. نوفّر خطط تقسيط مرنة تناسب ميزانيتك — وكل شي يتحدد بالاتفاق.
-      </div></div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        هل التقسيط متوافق مع الشريعة الإسلامية؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        نعم، جميع معاملاتنا مبنية على عقود بيع حقيقية متوافقة مع أحكام الشريعة الإسلامية.
-      </div></div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        وش الأوراق المطلوبة؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        بشكل عام نحتاج الهوية الوطنية وتعريف بالراتب. الأوراق تختلف حسب نوع المنتج — تواصل معنا ونوضح لك المطلوب بالتحديد.
-      </div></div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">
-        هل تخدمون مناطق خارج بريدة؟
-        <i class="fas fa-chevron-down"></i>
-      </button>
-      <div class="faq-a"><div class="faq-a-inner">
-        مقرنا الرئيسي في بريدة ونخدم عملاءنا في منطقة القصيم. تواصل معنا وبنوضح لك إمكانية الخدمة في منطقتك.
-      </div></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section class="testimonials-section" id="testimonials">
-  <h2 class="section-title">آراء عملائنا</h2>
-  <p class="section-sub">تجارب حقيقية من عملاء استفادوا من خدماتنا</p>
-  <div class="testimonials-track">
-    <div class="testimonials-container" id="testimonialsContainer">
-
-      <div class="t-card" style="background: linear-gradient(135deg, #0B6E4F, #084A35);" data-index="0" data-active="true">
-        <div class="t-name">أبو محمد</div>
-        <div class="t-stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-        </div>
-        <p class="t-text">تعاملت معهم في تقسيط جوالات وأجهزة، والتجربة كانت ممتازة. إجراءات سريعة وأقساط مريحة وتعامل راقي.</p>
-      </div>
-
-      <div class="t-card" style="background: linear-gradient(135deg, #2E86AB, #1B5E7D);" data-index="1">
-        <div class="t-name">خالد العتيبي</div>
-        <div class="t-stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-        </div>
-        <p class="t-text">جهّزت بيتي كامل أثاث وأجهزة بالتقسيط من عندهم. الأسعار منافسة والتعامل صريح وواضح من البداية.</p>
-      </div>
-
-      <div class="t-card" style="background: linear-gradient(135deg, #C49530, #9A7420);" data-index="2">
-        <div class="t-name">نورة الحربي</div>
-        <div class="t-stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-        </div>
-        <p class="t-text">أخذت لابتوب لولدي للدراسة بالتقسيط. الإجراءات كانت بسيطة وسريعة والأقساط الشهرية مريحة ما أثرت على ميزانيتي.</p>
-      </div>
-
-      <div class="t-card" style="background: linear-gradient(135deg, #7B2D8E, #5A1D6A);" data-index="3">
-        <div class="t-name">فهد المطيري</div>
-        <div class="t-stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-        </div>
-        <p class="t-text">صراحة أفضل تجربة تقسيط مريت فيها. الشباب متعاونين ويوضحون لك كل شي قبل ما توقع. أنصح فيهم بقوة.</p>
-      </div>
-
-    </div>
-    <div class="t-nav">
-      <button onclick="slideTesti('prev')"><i class="fas fa-chevron-right"></i></button>
-      <button onclick="slideTesti('next')"><i class="fas fa-chevron-left"></i></button>
-    </div>
-  </div>
-</section>
-
-<!-- MAP -->
-<section class="map-section">
-  <iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d43.9747!3d26.3556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z2KjYsdmK2K_YqSA5WENIKzg4!5e0!3m2!1sar!2ssa"
-    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-  </iframe>
-</section>
-
-<!-- FOOTER -->
-<footer class="main-footer">
-  <div class="footer-inner">
-    <div>
-      <div class="footer-brand">
-        <i class="fas fa-mountain" style="color:var(--clr-gold)"></i> قمة الفرصة التجارية
-      </div>
-      <p class="footer-desc">مؤسسة سعودية متخصصة في بيع الأجهزة والأثاث بالتقسيط المريح. نخدم عملاءنا في بريدة ومنطقة القصيم بثقة وشفافية.</p>
-      <div class="footer-social">
-        <a href="#" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
-        <a href="#" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
-        <a href="#" aria-label="سناب شات"><i class="fab fa-snapchat"></i></a>
-        <a href="#" aria-label="انستقرام"><i class="fab fa-instagram"></i></a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h4>روابط سريعة</h4>
-      <ul>
-        <li><a href="#services">خدماتنا</a></li>
-        <li><a href="#why">لماذا نحن</a></li>
-        <li><a href="#about">من نحن</a></li>
-        <li><a href="#faq">الأسئلة الشائعة</a></li>
-        <li><a href="#testimonials">آراء العملاء</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>تواصل معنا</h4>
-      <div class="footer-contact-item">
-        <i class="fab fa-whatsapp"></i>
-        <a href="https://wa.me/+966555171283">966555171283</a>
-      </div>
-      <div class="footer-contact-item">
-        <i class="fas fa-map-marker-alt"></i>
-        <span>شارع الثلاثين، حي الفايزية<br/>بريدة 52391</span>
-      </div>
-      <div class="footer-contact-item">
-        <i class="fas fa-clock"></i>
-        <span>السبت - الخميس<br/>9 ص — 9 م</span>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div class="container">
-      © 2025-2026 جميع الحقوق محفوظة لمؤسسة <a href="#">قمة الفرصة التجارية</a>
-    </div>
-  </div>
-</footer>
-
-<!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/+966555171283" class="floating-wa" target="_blank">
-  <span>واتساب</span>
-  <i class="fab fa-whatsapp"></i>
-</a>
-
-<!-- SCHEMA.ORG -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "مؤسسة قمة الفرصة التجارية",
-  "description": "تقسيط أجهزة إلكترونية وجوالات وأثاث بأقساط مريحة في بريدة، القصيم",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "بريدة",
-    "addressRegion": "القصيم",
-    "addressCountry": "SA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 26.3556,
-    "longitude": 43.9747
-  },
-  "url": "https://qimatalforsa.com"
-}
-</script>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<footer class="end" id="contact"><div class="w"><svg class="m" viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg>
+<h2>تواصل معنا</h2><a class="tel" href="tel:+966554517851" aria-label="0554517851"><span>0554</span><b>51</b><span>78</span><b>51</b></a>
+<div class="acts"><a class="btn gold" href="https://wa.me/966554517851" target="_blank" rel="noopener">واتساب</a><a class="btn line" href="tel:+966554517851">اتصال</a></div>
+<div class="info"><a href="https://www.google.com/maps/search/?api=1&amp;query=3401+%D8%B7%D8%B1%D9%8A%D9%82+%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1+%D8%B3%D9%84%D8%B7%D8%A7%D9%86+%D8%A8%D9%86+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2+%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9" target="_blank" rel="noopener">3401 طريق الأمير سلطان بن عبدالعزيز، حي الفايزية، بريدة</a><span>السبت إلى الخميس، 9 صباحاً إلى 9 مساءً</span></div>
+<div class="cr"><span>© 2026 مؤسسة قمة الفرصة التجارية</span><span>الرقم الموحد 7006624055</span></div></div></footer>
 <script>
-// ── Header scroll effect
-window.addEventListener('scroll', () => {
-  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 60);
-});
-
-// ── Mobile menu
-function toggleMobile() {
-  document.getElementById('mobileMenu').classList.toggle('open');
-  document.getElementById('mobileOverlay').classList.toggle('open');
-}
-
-// ── FAQ accordion
-function toggleFaq(btn) {
-  const item = btn.parentElement;
-  const wasOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-  if (!wasOpen) item.classList.add('open');
-}
-
-// ── Testimonials slider
-let currentTesti = 0;
-const cards = document.querySelectorAll('.t-card');
-function updateTesti() {
-  cards.forEach((c, i) => {
-    c.removeAttribute('data-active');
-    c.removeAttribute('data-next');
-    const diff = (i - currentTesti + cards.length) % cards.length;
-    if (diff === 0) c.setAttribute('data-active', 'true');
-    else if (diff === 1) c.setAttribute('data-next', '1');
-    else if (diff === 2) c.setAttribute('data-next', '2');
-  });
-}
-function slideTesti(dir) {
-  if (dir === 'next') currentTesti = (currentTesti + 1) % cards.length;
-  else currentTesti = (currentTesti - 1 + cards.length) % cards.length;
-  updateTesti();
-}
-// Auto slide
-setInterval(() => slideTesti('next'), 5000);
-
-// ── Intersection Observer for animations
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('visible');
-      obs.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.15 });
-
-document.querySelectorAll('.service-card, .why-item').forEach((el, i) => {
-  el.style.animationDelay = `${i * 0.12}s`;
-  obs.observe(el);
-});
+document.documentElement.classList.add('js');
+var hd=document.getElementById('hd'),f=function(){hd.classList.toggle('on',scrollY>innerHeight*.45)};addEventListener('scroll',f,{passive:true});f();
+var T=[].slice.call(document.querySelectorAll('[role=tab]'));
+function go(i,k){T.forEach(function(t,j){var s=i===j;t.setAttribute('aria-selected',s);t.tabIndex=s?0:-1;document.getElementById('p'+j).classList.toggle('cur',s)});if(k)T[i].focus()}
+T.forEach(function(t,i){t.onclick=function(){go(i)};t.onkeydown=function(e){var d={ArrowDown:1,ArrowLeft:1,ArrowUp:-1,ArrowRight:-1}[e.key];if(d){e.preventDefault();go((i+d+T.length)%T.length,1)}}});go(0);
+// زر «استعلم عن عقدك» يطلع لحاله أول ما ينرفع ملف contract.html
+if(location.protocol!='file:')fetch('contract.html',{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok){document.querySelectorAll('.lk').forEach(function(e){e.hidden=false});document.querySelector('.nolk').hidden=true}}).catch(function(){});
 </script>
-</body>
-</html>
+</body></html>
