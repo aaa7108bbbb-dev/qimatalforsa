@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#061425">
 <title>مؤسسة قمة الفرصة التجارية</title>
-<meta name="description" content="مؤسسة قمة الفرصة التجارية في بريدة: جوالات وأجهزة وأثاث بأقساط مريحة، ونظام متكامل لإدارة العقود والتحصيل.">
+<meta name="description" content="مؤسسة قمة الفرصة التجارية في بريدة: جوالات وأجهزة وأثاث بأقساط مريحة، واستعلام عن عقدك والمبلغ المتبقي.">
 <meta property="og:title" content="مؤسسة قمة الفرصة التجارية">
 <meta property="og:description" content="مشترياتك بالتقسيط، بأقساط مريحة وبدون تعقيد.">
 <meta property="og:url" content="https://qimatalforsa.com">
@@ -33,7 +33,7 @@ header{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background 
 header.on{background:rgba(6,20,37,.95);box-shadow:0 1px 0 rgba(217,171,85,.35)}
 header .w{display:flex;align-items:center;gap:36px;height:72px;width:min(1400px,100% - 48px)}
 .brand{display:flex;align-items:center;gap:12px;font:700 22px var(--disp);opacity:0;transition:opacity .3s}
-.on .brand{opacity:1}.brand svg{width:42px}
+.on .brand{opacity:1}header .btn{visibility:hidden}header.on .btn{visibility:visible}.brand svg{width:42px}
 nav{display:flex;gap:32px;margin-inline-start:auto;font-size:16px;color:#dbe4ee}nav a:hover{color:var(--gold)}
 header .btn{min-height:44px;font-size:16px;padding:4px 22px;border-radius:11px}
 
@@ -55,24 +55,6 @@ h1{font-size:clamp(62px,9.6vw,136px);font-weight:700;line-height:1.3;margin-top:
 .lat{font:400 clamp(13px,1.5vw,20px) Marcellus,serif;letter-spacing:.42em;margin-inline-end:-.42em;color:var(--gold);direction:ltr}
 .say{font-size:clamp(18px,1.7vw,23px);color:#dfe8f1;margin:16px 0 26px}
 .acts{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-
-.prog{background:var(--night);color:#fff;padding:110px 0 130px}
-.prog h2{color:#fff;margin-bottom:44px}
-.shell{display:grid;grid-template-columns:270px 1fr;border:1px solid rgba(217,171,85,.38);border-radius:26px;overflow:hidden;background:linear-gradient(150deg,#12355a,#0b2138 45%,#081a2e);box-shadow:0 40px 90px rgba(0,0,0,.45)}
-.tabs{padding:22px;display:grid;align-content:start;gap:10px;background:rgba(3,12,23,.5);border-inline-end:1px solid rgba(217,171,85,.22)}
-.tabs button{font:600 21px var(--disp);text-align:start;color:#e8eef5;background:none;border:1px solid transparent;border-radius:14px;padding:13px 22px;cursor:pointer;transition:background .2s}
-.tabs button:hover{background:rgba(255,255,255,.06)}
-.tabs button[aria-selected=true]{background:linear-gradient(160deg,#f6dfa4,#d9ab55 60%,#b98530);color:var(--navy)}
-.panes{display:grid;position:relative;overflow:hidden}
-.panes>svg{position:absolute;left:-150px;bottom:-60px;width:620px;opacity:.07;pointer-events:none}
-.js [role=tabpanel]{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .35s}
-.js [role=tabpanel].cur{visibility:visible;opacity:1}
-[role=tabpanel]{padding:44px 52px 50px;position:relative}
-[role=tabpanel] h3{font-size:clamp(34px,3.6vw,50px);background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content}
-.lead{font-size:20px;color:#dfe8f1;margin-bottom:24px}
-dl{display:grid;grid-template-columns:1fr 1fr;column-gap:52px}
-dl div{padding:18px 0;border-top:1px solid rgba(217,171,85,.24)}
-dt{font:600 22px var(--disp);color:#fff}dd{color:var(--soft);font-size:16.5px;line-height:1.7}
 
 
 .about{background:linear-gradient(120deg,#12355a,#0b2138 50%,#061425);color:#fff;position:relative;overflow:hidden;padding:120px 0}
@@ -98,15 +80,11 @@ details p{padding:0 0 24px;max-width:36em;color:#3d4b5b}
 .cr{border-top:1px solid rgba(217,171,85,.25);padding-top:26px;color:var(--soft);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 30px}
 
 @media(max-width:1000px){nav{display:none}header .btn{margin-inline-start:auto}
-.shell{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(5,1fr);gap:4px;padding:10px;border:0;border-bottom:1px solid rgba(217,171,85,.22)}
-.tabs button{padding:12px 2px;text-align:center;font-size:18px}.faq .w{grid-template-columns:1fr;gap:28px}}
+.faq .w{grid-template-columns:1fr;gap:28px}}
 @media(max-width:640px){.w,header .w{width:calc(100% - 36px)}
 .hero{grid-template-rows:44svh auto;background:radial-gradient(130% 46% at 50% 44%,#1d4a76 0,#0e2b49 40%,transparent 74%),linear-gradient(#04101e,#0a2039 44%,#061425)}
 .sky svg{height:min(29svh,56vw)}.acts .btn{width:100%;max-width:340px}
-.prog,.about,.faq{padding:76px 0}.end{padding-top:76px}
-.prog h2{margin-bottom:28px}
-.shell{border-radius:20px}.tabs button{font-size:15.5px;border-radius:10px}
-[role=tabpanel]{padding:26px 22px 30px}dl{grid-template-columns:1fr}dl div{padding:14px 0}
+.about,.faq{padding:76px 0}.end{padding-top:76px}
 summary{font-size:20px}.info{flex-direction:column;align-items:center;gap:14px}.cr{justify-content:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -119,8 +97,8 @@ summary{font-size:20px}.info{flex-direction:column;align-items:center;gap:14px}.
 </defs></svg>
 
 <header id="hd"><div class="w"><a class="brand" href="#top"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg>قمة الفرصة</a>
-<nav aria-label="أقسام الصفحة"><a href="#program">البرنامج</a><a class="lk" href="contract.html" hidden>استعلم عن عقدك</a><a href="#about">من نحن</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل معنا</a></nav>
-<a class="btn line" href="https://app.qimatalforsa.com">دخول البرنامج</a></div></header>
+<nav aria-label="أقسام الصفحة"><a href="#about">من نحن</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn line lk" href="contract.html" hidden>استعلم عن عقدك</a></div></header>
 
 <main id="top">
 <section class="hero">
@@ -128,16 +106,13 @@ summary{font-size:20px}.info{flex-direction:column;align-items:center;gap:14px}.
 <div class="ground"><div class="ref"><i></i><i></i><i></i></div>
 <h1>قمة الفرصة</h1><p class="lat">QIMAT ALFORSA</p>
 <p class="say">مشترياتك بالتقسيط، بأقساط مريحة وبدون تعقيد</p>
-<div class="acts"><a class="btn gold" href="https://app.qimatalforsa.com">دخول البرنامج</a><a class="btn line lk" href="contract.html" hidden>استعلم عن عقدك</a><a class="btn line nolk" href="#program">تعرّف على البرنامج</a></div></div>
+<div class="acts"><a class="btn gold lk" href="contract.html" hidden>استعلم عن عقدك</a><a class="btn gold" id="wa" href="https://wa.me/966554517851" target="_blank" rel="noopener">تواصل واتساب</a></div></div>
 </section>
-
-<section class="prog" id="program"><div class="w"><h2>وش داخل البرنامج</h2>
-<div class="shell"><div class="tabs" role="tablist" aria-label="أقسام البرنامج"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">الرئيسية</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex=-1>العقود</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex=-1>المالية</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex=-1>التقارير</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex=-1>الإعدادات</button></div><div class="panes"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg><div role="tabpanel" id="p0" aria-labelledby="t0"><h3>الرئيسية</h3><p class="lead">كل اللي صار اليوم قدامك أول ما تفتح.</p><dl><div><dt>اليوم</dt><dd>العقود الجديدة والسدادات والتعديلات، ومتى صارت ومن سواها.</dd></div><div><dt>دفتر اليومية</dt><dd>كل مبلغ دخل أو طلع، مرتب باليوم.</dd></div><div><dt>كشف الحساب</dt><dd>حركة أي فترة تختارها من تاريخ إلى تاريخ.</dd></div><div><dt>الدورة</dt><dd>أقساط الدورة ووعود السداد والمستحقات بصفحة وحدة.</dd></div></dl></div><div role="tabpanel" id="p1" aria-labelledby="t1"><h3>العقود</h3><p class="lead">من كتابة العقد إلى آخر قسط.</p><dl><div><dt>عقد جديد</dt><dd>تفحص العميل برقم الهوية أو الجوال قبل ما تكتب العقد.</dd></div><div><dt>التحصيل</dt><dd>تسجيل القسط، أو السداد المبكر وإنهاء العقد.</dd></div><div><dt>ملف العميل</dt><dd>عقود العميل وسداداته وكفيله بمكان واحد.</dd></div><div><dt>تذكير المتأخرين</dt><dd>رسائل واتساب جاهزة حسب مدة التأخير.</dd></div><div><dt>كشوف العقود</dt><dd>كشف حساب رسمي بالشعار، جاهز للطباعة والإرسال.</dd></div></dl></div><div role="tabpanel" id="p2" aria-labelledby="t2"><h3>المالية</h3><p class="lead">وين الفلوس، ولمن.</p><dl><div><dt>الحسابات</dt><dd>رصيد كل فرصة وحركتها وكشفها.</dd></div><div><dt>السلف</dt><dd>من أخذ، وكم سدد، وكم باقي.</dd></div><div><dt>الزكاة</dt><dd>صندوق مستقل للجمع والصرف.</dd></div><div><dt>المبالغ المعلّقة</dt><dd>اللي لك واللي عليك إلى أن يتسدد.</dd></div><div><dt>الجرد</dt><dd>مطابقة الموجود مع المسجل.</dd></div><div><dt>البنوك</dt><dd>أرصدة الحسابات البنكية.</dd></div></dl></div><div role="tabpanel" id="p3" aria-labelledby="t3"><h3>التقارير</h3><p class="lead">الصورة الكاملة لكل دورة.</p><dl><div><dt>الدورة الحالية</dt><dd>المستحق والمحصّل ونسبة التحصيل.</dd></div><div><dt>الأقساط الجاية</dt><dd>المتوقع دخوله في الدورات القادمة.</dd></div><div><dt>المراكز المالية</dt><dd>صافي مركز كل فرصة.</dd></div><div><dt>تقرير السدادات</dt><dd>كل السدادات للفترة اللي تختارها.</dd></div><div><dt>السداد المبكر</dt><dd>العقود اللي انتهت قبل وقتها ونسبة خصمها.</dd></div></dl></div><div role="tabpanel" id="p4" aria-labelledby="t4"><h3>الإعدادات</h3><p class="lead">بياناتك محفوظة وتحت يدك.</p><dl><div><dt>المؤسسة</dt><dd>بيانات المؤسسة والنسب ورقم الدخول السري.</dd></div><div><dt>النسخ الاحتياطي</dt><dd>نسخة من بياناتك ترجع لها وقت ما تحتاج.</dd></div><div><dt>سجل النشاط</dt><dd>كل تعديل مسجل بوقته.</dd></div></dl></div></div></div></div></section>
 
 <section class="about" id="about"><svg viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg><div class="w"><h2>مؤسسة سعودية من بريدة، نبيع الأجهزة والأثاث والجوالات بالتقسيط المريح.</h2>
 <p>نخدم عملاءنا في بريدة ومنطقة القصيم بإجراءات سهلة وتعامل واضح، مبني على الثقة والالتزام بأحكام الشريعة الإسلامية.</p></div></section>
 
-<section class="faq" id="faq"><div class="w"><h2>الأسئلة الشائعة</h2><div><details name="faq"><summary>وش المنتجات المتاحة بالتقسيط؟</summary><p>الجوالات والأجهزة الإلكترونية واللابتوبات والأثاث والأجهزة المنزلية وبضائع متنوعة. تواصل معنا واسأل عن أي منتج تبيه.</p></details><details name="faq"><summary>هل أحتاج كفيل؟</summary><p>حسب نوع المنتج وقيمة التقسيط. في كثير من الحالات ما تحتاج كفيل، ونوضح لك حسب حالتك.</p></details><details name="faq"><summary>كم مدة الأقساط؟</summary><p>تختلف حسب المنتج وقيمته، وتتحدد بالاتفاق بما يناسب ميزانيتك.</p></details><details name="faq"><summary>هل التقسيط متوافق مع الشريعة؟</summary><p>نعم، معاملاتنا مبنية على عقود بيع حقيقية متوافقة مع أحكام الشريعة الإسلامية.</p></details><details name="faq"><summary>وش الأوراق المطلوبة؟</summary><p>بشكل عام الهوية الوطنية وتعريف بالراتب، وتختلف حسب نوع المنتج.</p></details><details name="faq"><summary>هل تخدمون خارج بريدة؟</summary><p>مقرنا في بريدة ونخدم عملاءنا في منطقة القصيم. تواصل معنا ونوضح لك إمكانية الخدمة في منطقتك.</p></details></div></div></section>
+<section class="faq" id="faq"><div class="w"><h2>الأسئلة الشائعة</h2><div><details name="faq" class="lk" hidden><summary>كيف أعرف المتبقي علي؟</summary><p>من «<a href="contract.html" style="text-decoration:underline">استعلم عن عقدك</a>»: اكتب رقم الهوية والجوال المسجل ورقم العقد، ويطلع لك عقدك وسداداتك والمبلغ المتبقي.</p></details><details name="faq"><summary>وش المنتجات المتاحة بالتقسيط؟</summary><p>الجوالات والأجهزة الإلكترونية واللابتوبات والأثاث والأجهزة المنزلية وبضائع متنوعة. تواصل معنا واسأل عن أي منتج تبيه.</p></details><details name="faq"><summary>هل أحتاج كفيل؟</summary><p>حسب نوع المنتج وقيمة التقسيط. في كثير من الحالات ما تحتاج كفيل، ونوضح لك حسب حالتك.</p></details><details name="faq"><summary>كم مدة الأقساط؟</summary><p>تختلف حسب المنتج وقيمته، وتتحدد بالاتفاق بما يناسب ميزانيتك.</p></details><details name="faq"><summary>هل التقسيط متوافق مع الشريعة؟</summary><p>نعم، معاملاتنا مبنية على عقود بيع حقيقية متوافقة مع أحكام الشريعة الإسلامية.</p></details><details name="faq"><summary>وش الأوراق المطلوبة؟</summary><p>بشكل عام الهوية الوطنية وتعريف بالراتب، وتختلف حسب نوع المنتج.</p></details><details name="faq"><summary>هل تخدمون خارج بريدة؟</summary><p>مقرنا في بريدة ونخدم عملاءنا في منطقة القصيم. تواصل معنا ونوضح لك إمكانية الخدمة في منطقتك.</p></details></div></div></section>
 </main>
 
 <footer class="end" id="contact"><div class="w"><svg class="m" viewBox="-102 -134 204 204" aria-hidden="true"><use href="#mk"/></svg>
@@ -148,10 +123,7 @@ summary{font-size:20px}.info{flex-direction:column;align-items:center;gap:14px}.
 <script>
 document.documentElement.classList.add('js');
 var hd=document.getElementById('hd'),f=function(){hd.classList.toggle('on',scrollY>innerHeight*.45)};addEventListener('scroll',f,{passive:true});f();
-var T=[].slice.call(document.querySelectorAll('[role=tab]'));
-function go(i,k){T.forEach(function(t,j){var s=i===j;t.setAttribute('aria-selected',s);t.tabIndex=s?0:-1;document.getElementById('p'+j).classList.toggle('cur',s)});if(k)T[i].focus()}
-T.forEach(function(t,i){t.onclick=function(){go(i)};t.onkeydown=function(e){var d={ArrowDown:1,ArrowLeft:1,ArrowUp:-1,ArrowRight:-1}[e.key];if(d){e.preventDefault();go((i+d+T.length)%T.length,1)}}});go(0);
 // زر «استعلم عن عقدك» يطلع لحاله أول ما ينرفع ملف contract.html
-if(location.protocol!='file:')fetch('contract.html',{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok){document.querySelectorAll('.lk').forEach(function(e){e.hidden=false});document.querySelector('.nolk').hidden=true}}).catch(function(){});
+if(location.protocol!='file:')fetch('contract.html',{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok){document.querySelectorAll('.lk').forEach(function(e){e.hidden=false});document.getElementById('wa').className='btn line'}}).catch(function(){});
 </script>
 </body></html>
